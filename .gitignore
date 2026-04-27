@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime artifacts
+*.log
+*.tmp
+
+# Project-generated artifacts
+checkpoints/
+outputs/
+weight/
+*.pt
+PRD.md
+
+# Optional: large local dataset artifacts (uncomment if needed)
+dataset/
